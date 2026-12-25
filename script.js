@@ -21,7 +21,7 @@
 
       wrapper.classList.add('avatar-failed');
       wrapper.setAttribute('role', 'img');
-      wrapper.setAttribute('aria-label', 'Logo HorizonX');
+      wrapper.setAttribute('aria-label', 'Foto profil Gatha');
     };
 
     avatar.addEventListener('error', markFailed);
@@ -94,7 +94,7 @@
       if (navigator.share) {
         navigator.share({
           title: document.title,
-          text: 'Gatha - Web Development',
+          text: 'Gatha — Web Developer',
           url: url
         }).catch(function (err) {
           /* Pengguna menutup dialog share -> abaikan */
